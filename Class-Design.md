@@ -37,7 +37,7 @@ Similar to seller, If we have Sport specific Package details then we can inherit
 As we have declared `list of Package` in `Seller `class. Here List element can be initiaised with any of the base or derived class of `Package`.  
 
 Other Thinkable Areas:-
-1. Payment Gateway
-2. Needs to create server to store all data in database.
-3. Type of database
-4. or abhi yaad ni ara.
+1. Payment Gateway  
+2. Needs to create server to store all data in database.  
+3. Type of database  
+4. or abhi yaad ni ara.  
