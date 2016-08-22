@@ -19,8 +19,9 @@
 `EnumSportType type;`  
 `Address address; //Consist of Playing Destination City,address, ContactNumber, ContactNumber2`  
 `Location gpsLocation;`  
-`List of Packages[]; // list of packages offerd by the seller`  
+`List of Packages[]; // list of packages offerd by the seller, may contain derived of package class object`  
 `}`  
+If we have Sport specific Seller details, then we can Inherit Seller Class create new Class like `RiverRaftingSeller`  
 
 ### //Package class: defines package details offered by the seller
 `class Package {  `  
@@ -32,4 +33,11 @@
 `int noOfPersonsIncluded; //default 1  `  
 `Double additionalChargesPerPerson; //default 0  `  
 `}  `  
+Similar to seller, If we have Sport specific Package details then we can inherit Package class to have derived Package Class like `RiverRaftingPackage`  
+As we have declared `list of Package` in `Seller `class. Here List element can be initiaised with any of the base or derived class of `Package`.  
 
+Other Thinkable Areas:-
+1. Payment Gateway
+2. Needs to create server to store all data in database.
+3. Type of database
+4. or abhi yaad ni ara.
