@@ -13,14 +13,14 @@
 `}  `  
 
 ### //seller details
-`class Seller {  `  
-`int id;  `  
-`String name;  `  
-`EnumSportType type;  `  
-`Address address; //Consist of Playing Destination City, String address, String ContactNumber, String ContactNumber2  `  
-`Location gpsLocation;  `  
-`List of Packages[]; // list of packages offerd by the seller  `  
-`}  `  
+`class Seller {`  
+`int id;`  
+`String name;`  
+`EnumSportType type;`  
+`Address address; //Consist of Playing Destination City,address, ContactNumber, ContactNumber2`  
+`Location gpsLocation;`  
+`List of Packages[]; // list of packages offerd by the seller`  
+`}`  
 
 ### //Package class: defines package details offered by the seller
 `class Package {  `  
